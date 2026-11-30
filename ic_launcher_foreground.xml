@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- خلفية بلون البحر -->
+    <path
+        android:fillColor="#006994"
+        android:pathData="M0,0h108v108h-108z" />
+    
+    <!-- نص AMH -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,45 L28,45 L28,50 L24,50 L24,58 L20,58 L20,50 L16,50 L16,45 L20,45 Z M32,45 L40,45 L40,58 L36,58 L36,54 L32,54 L32,58 L28,58 L28,45 L32,45 Z M32,49 L36,49 L36,50 L32,50 Z M44,45 L52,45 L52,58 L48,58 L48,54 L44,54 L44,58 L40,58 L40,45 L44,45 Z M44,49 L48,49 L48,50 L44,50 Z" />
+</vector>
