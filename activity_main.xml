@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#E0F7FA"
+    android:gravity="center_horizontal">
+
+    <!-- العنوان -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="منبه AMH الناطق"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#006994"
+        android:layout_marginBottom="32dp" />
+
+    <!-- منتقي الوقت -->
+    <TimePicker
+        android:id="@+id/timePicker"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:timePickerMode="spinner"
+        android:layout_marginBottom="24dp" />
+
+    <!-- حقل إدخال الرسالة -->
+    <EditText
+        android:id="@+id/messageInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="اكتب الرسالة التي سينطقها المنبه"
+        android:padding="16dp"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="24dp"
+        android:textSize="16sp" />
+
+    <!-- زر ضبط المنبه -->
+    <Button
+        android:id="@+id/setAlarmBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ضبط المنبه"
+        android:backgroundTint="#006994"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- زر إلغاء المنبه -->
+    <Button
+        android:id="@+id/cancelAlarmBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="إلغاء المنبه"
+        android:backgroundTint="#D32F2F"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:layout_marginBottom="24dp" />
+
+    <!-- نص الحالة -->
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="الحالة: جاهز"
+        android:textSize="16sp"
+        android:textColor="#00334E"
+        android:textStyle="italic" />
+
+</LinearLayout>
